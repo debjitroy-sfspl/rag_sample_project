@@ -1,0 +1,15 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ChromaDB database
+chroma_db/
+
+# Environment variables and API keys
+.env
+
+# IDE files
+.vscode/
